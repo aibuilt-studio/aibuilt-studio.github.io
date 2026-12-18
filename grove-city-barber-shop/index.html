@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grove City Barber Shop — Demo Concept</title>
+<meta name="description" content="Old-school barber shop in Grove City, Ohio. Classic cuts, skin fades, straight razor shaves. 4.9 stars from 207 reviews.">
+<style>
+  :root{--ink:#17130f;--paper:#f4ead8;--cream:#fffaf0;--amber:#c8872a;--red:#9e2b25;--muted:#6f6252}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .pole{height:10px;background:repeating-linear-gradient(45deg,var(--red) 0 18px,var(--cream) 18px 36px,#27435f 36px 54px,var(--cream) 54px 72px)}
+  header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px clamp(20px,5vw,64px);background:var(--ink);color:var(--cream)}
+  .brand{font-size:15px;letter-spacing:.22em;text-transform:uppercase}
+  .brand b{color:var(--amber)}
+  nav{display:flex;gap:22px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  nav a{text-decoration:none;opacity:.85} nav a:hover{opacity:1;color:var(--amber)}
+  .hero{background:radial-gradient(900px 480px at 80% -10%,#4a3520 0,transparent 60%),linear-gradient(160deg,#221a12,#17130f 65%);color:var(--cream);padding:clamp(56px,9vw,110px) clamp(20px,5vw,64px) clamp(48px,7vw,84px)}
+  .kicker{font-family:Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--amber);margin-bottom:18px}
+  h1{font-size:clamp(44px,8vw,92px);line-height:.98;font-weight:700;max-width:11ch}
+  h1 em{color:var(--amber);font-style:normal}
+  .lede{margin-top:22px;font-size:clamp(17px,2.4vw,21px);max-width:56ch;color:#e8dcc4}
+  .stars{margin-top:26px;font-family:Arial,sans-serif;font-size:15px}
+  .stars .s{color:var(--amber);letter-spacing:.18em;font-size:18px}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .btn{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.06em;text-decoration:none;padding:15px 26px;border-radius:999px;font-size:15px}
+  .btn.primary{background:var(--amber);color:#1d1408}
+  .btn.ghost{border:1.5px solid #8a7a5f;color:var(--cream)}
+  .btn:hover{filter:brightness(1.08)}
+  section{padding:clamp(44px,7vw,76px) clamp(20px,5vw,64px)}
+  h2{font-size:clamp(30px,4.5vw,44px);line-height:1.1;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:62ch;margin-bottom:30px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--cream);border:1px solid #e0d2b4;border-top:4px solid var(--amber);border-radius:14px;padding:24px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .banner{background:var(--red);color:#fff3e2;text-align:center;padding:clamp(36px,6vw,58px) 20px}
+  .banner h2{color:#fff}
+  .banner p{max-width:60ch;margin:10px auto 0;font-size:17px;color:#f3d9c8}
+  .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:start}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .fact{background:var(--ink);color:var(--cream);border-radius:14px;padding:22px}
+  .fact .n{font-size:34px;color:var(--amber);line-height:1}
+  .fact .l{font-family:Arial,sans-serif;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;color:#cfc0a4}
+  table{width:100%;border-collapse:collapse;background:var(--cream);border:1px solid #e0d2b4;border-radius:14px;overflow:hidden}
+  td{padding:13px 18px;border-bottom:1px solid #eadfc6;font-size:16px}
+  tr:last-child td{border-bottom:none}
+  td:last-child{text-align:right;font-family:Arial,sans-serif;font-weight:700}
+  .visit{background:var(--ink);color:var(--cream)}
+  .visit .sub{color:#cfc0a4}
+  .visit a{color:var(--amber)}
+  footer{padding:26px clamp(20px,5vw,64px);font-family:Arial,sans-serif;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media(max-width:640px){nav{display:none}}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<header>
+  <div class="brand">Grove City <b>Barber Shop</b></div>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
+</header>
+
+<div class="hero">
+  <div class="kicker">Old school · No gimmicks · Since 2013</div>
+  <h1>A true old-school <em>American barber shop.</em></h1>
+  <p class="lede">Precision haircuts and straight razor shaves on Broadway in Grove City — finished the right way, with a hot steam towel and a razor neck shave.</p>
+  <div class="stars"><span class="s">★★★★★</span>&nbsp; <b>4.9</b> from <b>207 reviews</b></div>
+  <div class="cta">
+    <a class="btn primary" href="tel:+16145942504">Call (614) 594-2504</a>
+    <a class="btn ghost" href="https://www.instagram.com/grovecitybarbershop">Book via Instagram</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Services</h2>
+  <p class="sub">Quality over quantity — every barber takes the time to give you the best possible haircut, every time you come through the door. Walk-ins welcome, appointments through Booksy.</p>
+  <div class="grid">
+    <div class="card"><h3>Classic Haircut</h3><p>The shop standard: a precision cut tailored to you, finished with a hot towel and straight razor neck shave.</p></div>
+    <div class="card"><h3>Skin / Razor Fade</h3><p>Clean, sharp fades blended down to the skin — the cut Grove City keeps coming back for.</p></div>
+    <div class="card"><h3>Straight Razor Shave</h3><p>A proper hot-towel shave with a straight razor. Slow down, lean back, leave fresh.</p></div>
+    <div class="card"><h3>Beard Trim</h3><p>Shape, line-up and detail work so the beard matches the cut.</p></div>
+    <div class="card"><h3>Buzz Cut</h3><p>All-even, no fuss, in and out — still finished with the hot towel.</p></div>
+    <div class="card"><h3>Kids' Cuts</h3><p>Patient barbers and a shop that feels like a hangout — plenty of Grove City dads bring their sons here.</p></div>
+  </div>
+</section>
+
+<div class="banner">
+  <h2>Every cut ends with a hot towel.</h2>
+  <p>Hot steam towel and a straight razor neck shave on every haircut. That's not an upgrade here — that's just how it's done.</p>
+</div>
+
+<section id="about">
+  <div class="split">
+    <div>
+      <h2>Five barbers. One standard.</h2>
+      <p class="sub">Owner Lafe Adkins opened the shop in July 2013 with over 20 years in the trade. With five experienced barbers on duty daily, you get in and out feeling fresh — no assembly line, no rush job.</p>
+      <p class="sub">Superior men's grooming products, precision cuts and shaves, and a chair that feels like a hangout for the boys. That's why 207 reviewers gave it 4.9 stars.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="n">2013</div><div class="l">On Broadway since</div></div>
+      <div class="fact"><div class="n">5</div><div class="l">Barbers daily</div></div>
+      <div class="fact"><div class="n">4.9★</div><div class="l">207 reviews</div></div>
+      <div class="fact"><div class="n">20+</div><div class="l">Years of craft</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="hours">
+  <h2>Hours</h2>
+  <p class="sub">Walk-ins accepted. To skip the wait, book ahead through Booksy or give the shop a call.</p>
+  <table>
+    <tr><td>Tuesday – Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+    <tr><td>Saturday</td><td>9:00 AM – 2:00 PM</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+    <tr><td>Monday</td><td>Call for hours</td></tr>
+  </table>
+</section>
+
+<section class="visit" id="visit">
+  <h2>Find the shop</h2>
+  <p class="sub">4018 Broadway, Grove City, OH 43123<br>
+  <a href="tel:+16145942504">(614) 594-2504</a> ·
+  <a href="https://www.instagram.com/grovecitybarbershop">@grovecitybarbershop</a> ·
+  <a href="http://facebook.com/grovecitybarbershop">Facebook</a></p>
+  <div class="cta">
+    <a class="btn primary" href="tel:+16145942504">Call the shop</a>
+    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Grove+City+Barber+Shop+4018+Broadway+Grove+City+OH">Get directions</a>
+  </div>
+</section>
+
+<footer>
+  <span>Demo concept prepared by AI Built Studio — not the shop's official website.</span>
+  <span>Photos, prices &amp; Booksy link to be added with the owner.</span>
+</footer>
+</body>
+</html>
